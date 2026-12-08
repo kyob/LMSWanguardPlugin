@@ -7,5 +7,4 @@ parameters:
         - lib
     scanDirectories:
         - ../lms-core
-        - ../scan-deps/vendor
     reportUnmatchedIgnoredErrors: false
